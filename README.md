@@ -1,7 +1,6 @@
 # RBO - Vita
 
-
-An unofficial, single-player PS Vita port for **Ragnarok Battle Offline Expansion 3, English v9**. Version 1.0.2 uses a newly generated launcher icon, LiveArea banner, launch tile and splash screen. It retains the dedicated opening movie decoder.
+An unofficial, single-player PS Vita port for **Ragnarok Battle Offline Expansion 3, English v9**. Version 1.0.2 uses a newly generated launcher icon, LiveArea banner, launch tile and splash screen.
 
 > **The Vita-specific porting work was 100% AI-generated.** The icon, banner and splash art were generated from text prompts. The publisher makes no claim of personal authorship. The game, upstream projects and third-party libraries belong to their respective creators.
 
@@ -33,6 +32,21 @@ ux0:data/rbo/
 The supported `RBO_Ex3.exe` is 671,948 bytes with CRC32 `3DBFCC81`. Other versions can fail the startup check. Press Circle on a startup error to exit.
 
 After extracting your game, rename the folder that directly contains both `RBO_Ex3.exe` and `DATA` to `rbo` and copy it under `ux0:data/`. Keep `DATA/Movie/opening.mpg` for the opening. Avoid an extra folder level such as `rbo/RAGNAROK BATTLE OFFLINE/`.
+
+## Gameplay screenshots
+
+The Thief in Stages 1, 2, 3, 4 and 10. These are unedited gameplay captures from the port’s desktop test build. The on-screen FPS counter reflects that test environment. Actual Vita performance may vary.
+
+<p align="center">
+  <img src="docs/gameplay/stage-01.png" width="640" alt="Stage 1 — Thief slashing through Porings outside the city walls">
+</p>
+<p align="center">
+  <img src="docs/gameplay/stage-02.png" width="49%" alt="Stage 2 — Thief surrounded by desert monsters among palm trees">
+  <img src="docs/gameplay/stage-03.png" width="49%" alt="Stage 3 — Skeletons closing in on the Thief in a cave">
+  <br>
+  <img src="docs/gameplay/stage-04.png" width="49%" alt="Stage 4 — Thief launching an orc into the air in the forest">
+  <img src="docs/gameplay/stage-10.png" width="49%" alt="Stage 10 — Thief striking a bat in the sewer">
+</p>
 
 ## Play
 
