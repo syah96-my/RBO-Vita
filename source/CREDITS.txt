@@ -1,4 +1,4 @@
-RBO - Vita 1.0
+RBO - Vita 1.0.2
 The Vita-specific porting work was 100% AI-generated.
 The publisher makes no claim of personal authorship of the port or the game.
 

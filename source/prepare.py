@@ -337,3 +337,6 @@ for name in ('native/movie_audio.c','native/movie_audio.h','vendor/minimp3/minim
 
 from signatures import replace_signatures
 replace_signatures(out)
+
+from prepare_movie import patch_movie
+patch_movie(out)

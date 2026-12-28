@@ -44,7 +44,10 @@ def main():
     assets = ["labels.bgra=labels.bgra", "guide.bgra=guide.bgra", "skills.bgra=skills.bgra",
               "v2/LICENSE.txt=vita2d-LICENSE.txt", "icon0.png=sce_sys/icon0.png",
               "pic0.png=sce_sys/pic0.png", "splash.rgba=splash.rgba", "CREDITS.txt=CREDITS.txt",
-              "plmpeg-LICENSE.txt=plmpeg-LICENSE.txt"]
+              "plmpeg-LICENSE.txt=plmpeg-LICENSE.txt",
+              "livearea/template.xml=sce_sys/livearea/contents/template.xml",
+              "livearea/bg.png=sce_sys/livearea/contents/bg.png",
+              "livearea/startup.png=sce_sys/livearea/contents/startup.png"]
     run("vita-pack-vpk", "-s", "param.sfo", "-b", "eboot.bin",
         *(arg for entry in assets for arg in ("-a", entry)), "RBO-Vita.vpk")
     print(SRC / "RBO-Vita.vpk")

@@ -1,21 +1,21 @@
 # RBO - Vita
 
 
-An unofficial, single-player PS Vita port for **Ragnarok Battle Offline Expansion 3, English v9**. Version 1.0 was the first public release. This source snapshot has updated artwork. For installation, use the latest release.
+An unofficial, single-player PS Vita port for **Ragnarok Battle Offline Expansion 3, English v9**. Version 1.0.2 uses a newly generated launcher icon, LiveArea banner, launch tile and splash screen. It retains the dedicated opening movie decoder.
 
 > **The Vita-specific porting work was 100% AI-generated.** The icon, banner and splash art were generated from text prompts. The publisher makes no claim of personal authorship. The game, upstream projects and third-party libraries belong to their respective creators.
 
 Built on **[nightmoon-kill / RBO-Android-Ports](https://github.com/nightmoon-kill/RBO-Android-Ports)** and its predecessor [RBOios / RBOFFios](https://github.com/RBOios/RBOFFios). Thank you to both projects for the runtime and compatibility work that made this port possible.
 
-## Install 1.0
+## Install 1.0.2
 
 You need a homebrew-enabled PS Vita with VitaShell and your own English v9 PC installation. No Windows game executable, game archives, music, movies or saves are distributed here.
 
-1. Download the VPK from [the latest release](https://github.com/syah96-my/RBO-Vita/releases/latest) and install it with VitaShell.
+1. Download [RBO-Vita-1.0.2.vpk](https://github.com/syah96-my/RBO-Vita/releases/download/v1.0.2/RBO-Vita-1.0.2.vpk) from the [release page](https://github.com/syah96-my/RBO-Vita/releases/tag/v1.0.2) and install it with VitaShell.
 2. For a new installation, copy your own game files to `ux0:data/rbo/`. Keep the original folder structure. The executable must sit directly inside `rbo`.
 3. Launch **RBO - Vita** from the Vita home screen. Use Cross to confirm and Circle to return.
 
-**Reinstalling or updating** — Back up `ux0:data/rbo/DATA/SaveData/` first. Install the VPK over the existing app. The title ID stays `RBOEX3001` and the existing files stay in place.
+**Updating an existing installation** — Back up `ux0:data/rbo/DATA/SaveData/` first. Install the VPK over the existing app. The title ID stays `RBOEX3001` and the existing files stay in place.
 
 ```text
 ux0:data/rbo/
@@ -31,6 +31,8 @@ ux0:data/rbo/
 ```
 
 The supported `RBO_Ex3.exe` is 671,948 bytes with CRC32 `3DBFCC81`. Other versions can fail the startup check. Press Circle on a startup error to exit.
+
+After extracting your game, rename the folder that directly contains both `RBO_Ex3.exe` and `DATA` to `rbo` and copy it under `ux0:data/`. Keep `DATA/Movie/opening.mpg` for the opening. Avoid an extra folder level such as `rbo/RAGNAROK BATTLE OFFLINE/`.
 
 ## Play
 
@@ -53,7 +55,9 @@ Release the second button between shortcuts. The game still checks class, skill 
 
 ## Performance and support
 
-The renderer reduces repeated work in crowded fights without changing enemy counts or enabling frame skipping. The port also reuses a large loading buffer and writes periodic diagnostics on a separate thread. Actual frame rate depends on the scene. Version 1.0 has passed desktop regression checks. On-device testing is still needed.
+The renderer reduces repeated work in crowded fights without changing enemy counts or enabling frame skipping. The port also reuses a large loading buffer and writes periodic diagnostics on a separate thread. Actual frame rate depends on the scene. Version 1.0.2 has passed desktop regression checks. On-device testing is still needed.
+
+The 640×480 opening runs on a separate MPEG decoder thread with a four-picture buffer. The player follows the movie clock and can drop expired pictures to catch up. This applies only to video. The previous playback path is available if the buffer or worker cannot be created. During the opening, use `display_fps` in the log to judge playback. The game counter can stay at zero while the movie owns the display.
 
 For a freeze or slowdown, note the stage, enemy, class and what happened immediately before it. Review `ux0:data/rbo/vita.log` and `vita-previous.log` before sharing relevant lines. Keep game files and character saves private.
 

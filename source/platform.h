@@ -50,7 +50,7 @@ static void text_line(const char *s,int y,int size,uint32_t color){
 static void card(const char *status,const char *detail){
     uint32_t *p=screen+back*524288;
     for(int i=0;i<960*544;i++)p[i]=0xff241713;
-    text_line("RBO - VITA 1.0",153,5,0xff9ddaff);
+    text_line("RBO - VITA 1.0.2",153,5,0xff9ddaff);
     text_line(status,257,4,0xffffffff);
     text_line(detail,330,3,0xffbec5d1);
     flip();
@@ -170,6 +170,29 @@ void vita_bands(Band work){
     for(int i=workers;i<3;i++)work(NULL,i);
     if(workers)sceKernelWaitSema(done,workers,NULL);
     atomic_thread_fence(memory_order_acquire);
+}
+#include "movie_blit.h"
+static const MoviePicture *opening_frame;
+static uint32_t *opening_target;
+static void opening_band(void *ctx,size_t id){
+    (void)ctx;
+    movie_band(opening_frame,opening_target,(int)id);
+}
+void vita_movie_poll(void){
+    poll_pad();
+    heartbeat();
+}
+void vita_movie_display(const MoviePicture *frame){
+    static unsigned initialized;
+    opening_frame=frame;
+    opening_target=screen+back*524288;
+    if(!(initialized&(1u<<back))){
+        memset(opening_target,0,960*544*4);
+        initialized|=1u<<back;
+    }
+    vita_bands(opening_band);
+    flip();
+    video_frames++;
 }
 int rbo_audio_pull(int16_t*,int);
 static int sound(SceSize n,void *param){

@@ -60,7 +60,7 @@ static void log_start(void){
     time_t now=time(NULL);
     struct tm t={0};
     gmtime_r(&now,&t);
-    log_ready=fprintf(f,"\n=== RBO - Vita 1.0 / RBOEX3001 / %04d-%02d-%02d %02d:%02d:%02d UTC ===\n",
+    log_ready=fprintf(f,"\n=== RBO - Vita 1.0.2 / RBOEX3001 / %04d-%02d-%02d %02d:%02d:%02d UTC ===\n",
         t.tm_year+1900,t.tm_mon+1,t.tm_mday,t.tm_hour,t.tm_min,t.tm_sec)>0;
     log_stream=f;
     if(!log_ready)return;
