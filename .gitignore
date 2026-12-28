@@ -1,0 +1,30 @@
+# Game data, saves and personal logs must never be tracked.
+[Dd][Aa][Tt][Aa]/
+[Ss]ave[Dd]ata/
+*.[eE][xX][eE]
+*.[pP][aA][cC]
+*.sv4
+*.rv4
+*.v4
+*.ini
+*.log
+*.ppm
+*.zip
+*.vpk
+# Local upstream checkout, generated core and translated blocks
+/source/android/
+/source/core/
+/source/native/
+__pycache__/
+*.pyc
+*.o
+!/source/v2/*_gxp.o
+*.elf
+*.velf
+*.bin
+*.sfo
+*.pdb
+.env*
+.DS_Store
+Thumbs.db
+

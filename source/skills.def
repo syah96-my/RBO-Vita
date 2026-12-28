@@ -1,0 +1,13 @@
+// Class, class name, and four groups of label, icon and input.
+// 2/4/6/8 are down/back/forward/up, 3 is down-forward.
+// X/O/T are Cross/Circle/Triangle. A leading T starts casting.
+ROW(0,"Swordsman","Bash","blade","236O","Magnum","burst","236X","Endure","shield","22X","Provoke","shout","22O")
+ROW(1,"Archer","Double","arrows","236O","Charge","arrow","236X","Shower","rain","22O","Focus","target","22X")
+ROW(2,"Mage","Fire Bolt","fire","T22X","Cold Bolt","ice","T22O","Lightning","bolt","T236X","Thunder","storm","T236O")
+ROW(2,"Mage","Soul Strike","soul","22X","Fire Wall","wall","22O","Fire Ball","meteor","T46O","Frost Diver","crystals","T46X")
+ROW(2,"Mage","Napalm","burst","TT","Stone","stone","T66X","Energy","aura","T66O","Safety","shield","T28O")
+ROW(3,"Acolyte","Heal","heal","T22O","Blessing","bless","T22X","AGI Up","wings","T66X","Angelus","bell","T236O")
+ROW(3,"Acolyte","Holy Light","sun","236O","Pneuma","aura","22X","Teleport","portal","22O","AGI Down","slow","T44X")
+ROW(4,"Thief","Steal","loot","236X","Envenom","poison","236O","Double","twin","22T","Detox","heal","22X")
+ROW(4,"Thief","Sand","sand","66O","Throw","stone","22O","Dodge","wings","T","Hide","hide","TT")
+ROW(5,"Merchant","Cart","cart","22O","Mammon","coin","22X","Loud Voice","shout","236O","Counter","shield","T")

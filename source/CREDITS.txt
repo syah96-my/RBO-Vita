@@ -1,0 +1,21 @@
+RBO - Vita 1.0
+The Vita-specific porting work was 100% AI-generated.
+The publisher makes no claim of personal authorship of the port or the game.
+
+Built on nightmoon-kill / RBO-Android-Ports
+https://github.com/nightmoon-kill/RBO-Android-Ports
+Upstream iOS project by RBOios
+https://github.com/RBOios/RBOFFios
+Ragnarok Battle Offline by French-Bread. All game rights remain with their owners.
+Unofficial project. Requires a separate copy of the game.
+
+VitaSDK contributors https://vitasdk.org/
+vita2d by Sergi Granell (xerpi) and contributors (MIT, see vita2d-LICENSE.txt)
+PL_MPEG by Dominic Szablewski (MIT, see plmpeg-LICENSE.txt)
+minimp3 by lieff and contributors https://github.com/lieff/minimp3 (CC0)
+To the extent possible under law, the author(s) of minimp3 dedicated all
+copyright and related and neighboring rights to the public domain worldwide.
+This software is distributed without any warranty.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The icon and splash artwork were AI-generated from text prompts.
